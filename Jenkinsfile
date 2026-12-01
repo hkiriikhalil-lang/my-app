@@ -11,13 +11,13 @@ pipeline {
 
         stage('Build Docker Image') {
             steps {
-                bat 'docker build -t hkiriikhalil/my-app:latest .'
+bat '"C:\\Users\\amirt\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t hkiriikhalil/my-app:latest .'
             }
         }
 
         stage('Verify Docker Image') {
             steps {
-                bat 'docker images'
+              bat '"C:\\Users\\amirt\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" images'
             }
         }
     }
